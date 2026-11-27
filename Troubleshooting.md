@@ -1,0 +1,44 @@
+# Troubleshooting
+
+## A change to the mod does not show up in game
+
+The installed launcher copies its **own bundled** `DeuCore.jar` into the modpack before every start. Copying a jar into the modpack by hand is undone. Build and run a new installer, or start the launcher from the source folder with `npm run start`. See [Development](Development).
+
+## Windows warns about the installer
+
+The installer is not code signed. Only run installers from this repository's releases or ones you built yourself.
+
+## Login says the app is not approved
+
+This happens with an own Azure application that Mojang has not approved yet. See [Building](Building#own-azure-client-id), or leave the client ID empty.
+
+## The game does not start
+
+- Keep the console window on and read the last lines
+- Open the logs folder in the settings
+- Set Java back to automatic
+- Disable recently added mods
+- Create a new modpack to rule out a broken config
+
+## Shaders do nothing
+
+Install Iris in the same modpack.
+
+## Discord does not connect
+
+- The Discord desktop app must be running
+- Accept the authorization dialog in Discord
+- Use **Reset login** in the Discord settings tab
+- With an own app: check ID, secret and the redirect `http://localhost`
+
+## Friends cannot join my server
+
+Check that the server is running, give friends outside your network the public IP and open the port (UPnP button or manual forwarding). Some internet providers do not give you a public IPv4 address; port forwarding does not work there.
+
+## Cosmetics are not visible to others
+
+This is expected. See [Shop and cosmetics](Shop-and-Cosmetics#who-can-see-them).
+
+## Reporting a problem
+
+Open an [issue](https://github.com/EmilDeuOfficial/DeuClient/issues) with the version, what you did and the log. Remove tokens and personal data from logs and config files first.

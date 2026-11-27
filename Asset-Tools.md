@@ -1,0 +1,44 @@
+# Asset tools
+
+All scripts are in `tools/` and run with Node from the repository root.
+
+| Script | Creates |
+| --- | --- |
+| `generate-icons.cjs` | App icon, ICO and installer images from `img/` |
+| `generate-mod-assets.cjs` | In-game logo, emblem, window icons and the name icon |
+| `generate-cosmetics.cjs` | Cape textures and the name glyph |
+| `generate-ingame-ui.cjs` | UI fonts, line icons and shop assets |
+| `generate-mod-icons.cjs` | Mod menu card icons from `img/*.svg` |
+| `capes.cjs` | Capes (drawn as SVG), previews and Blockbench view files in `tools/capes/` |
+| `shop-assets.cjs` | Copies cosmetics from the mod to `public/cosmetics` for the launcher shop |
+| `embed-mod.cjs` | Copies the built jars to `resources/mods` |
+| `release.cjs` | GitHub release |
+
+`npm run icons` runs the first four.
+
+## Capes
+
+```powershell
+node tools\capes.cjs
+```
+
+```powershell
+node tools\shop-assets.cjs
+```
+
+A new cape or collection must be added to `Cosmetics` in the mod, to `assets/deucore/cosmetics.json` and to `COLLECTIONS` in `src/pages/Shop.tsx`.
+
+## Wings
+
+| Script | Purpose |
+| --- | --- |
+| `wings/<id>.cjs` | Model and texture of one style |
+| `wings/postprocess.cjs`, `postprocess2.cjs`, `postprocess3.cjs` | Corrections, run in this order after a generator |
+| `wings/animations.cjs` | Elytra flight animations, written into the models |
+| `wings/pairs.cjs` | View files with both wings (`wings/paare/`) |
+
+**Careful:** the generators and `animations.cjs` overwrite manual Blockbench edits. Commit your model before running them and check the diff.
+
+## Installer
+
+The dark theme is in `installer/installer.nsh`; the images come from `img/installer-*.svg` through `generate-icons.cjs`.

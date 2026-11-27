@@ -1,0 +1,83 @@
+# Building
+
+## Tools
+
+| Tool | Version | Purpose |
+| --- | --- | --- |
+| Windows | 10 or 11, x64 | Target system |
+| Git | any | Source |
+| Node.js | 20 or newer (tested with 24) | Launcher |
+| JDK | 25 or newer (tested with 26) | Both mods |
+
+Gradle is downloaded by the wrapper in each mod folder. `JAVA_HOME` must point to the JDK:
+
+```powershell
+$env:JAVA_HOME = 'C:\Program Files\Java\jdk-26'
+```
+
+## Full build
+
+```powershell
+git clone https://github.com/EmilDeuOfficial/DeuClient.git
+```
+
+```powershell
+cd DeuClient
+```
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\tools\build.ps1
+```
+
+This builds every `mod\mc*` project, runs `npm install` if needed and `npm run build`. Result: `release\DeuClient-Setup.exe`.
+
+The first build downloads Minecraft, Fabric and Electron and takes noticeably longer.
+
+## Step by step
+
+Mod for Minecraft 26.3:
+
+```powershell
+cd mod\mc26.3; .\gradlew.bat build; cd ..\..
+```
+
+Mod for Minecraft 1.21.4:
+
+```powershell
+cd mod\mc1.21.4; .\gradlew.bat build; cd ..\..
+```
+
+Launcher:
+
+```powershell
+npm install
+```
+
+```powershell
+npm run build
+```
+
+`npm run build` runs, in this order:
+
+1. `npm run icons`: renders icons, installer images, fonts and cosmetic textures
+2. `npm run embed-mod`: copies the built jars into `resources\mods` and writes `manifest.json` (needs **both** mods built)
+3. `npm run build:main`: compiles the main process to `dist-electron`
+4. `npm run build:renderer`: builds the interface to `dist`
+5. `electron-builder`: creates the installer in `release`
+
+`build\`, `dist\`, `dist-electron\` and `release\` are generated.
+
+## Changed files after a build
+
+A build rewrites some tracked files: font definitions, the cape view files in `tools\capes`, the jars in `resources\mods`, `package-lock.json` and line endings. If you did not work on assets, these changes carry no new content. Only commit the files you meant to change, and check `git diff` before discarding anything.
+
+## Own Azure client ID
+
+Without an own client ID the launcher uses the public Microsoft Live client, like many open source launchers. To use your own:
+
+1. [Azure portal](https://portal.azure.com): Microsoft Entra ID, App registrations, New registration
+2. Account type "Personal Microsoft accounts only"
+3. Redirect URI, platform "Public client/native": `https://login.microsoftonline.com/common/oauth2/nativeclient`
+4. Under Authentication turn on "Allow public client flows"
+5. Set the client ID in `electron/auth/config.ts` or start with the environment variable `DEUCLIENT_AZURE_CLIENT_ID`
+6. New apps must be approved by Mojang for the Minecraft API: [request access](https://aka.ms/mce-reviewappid)
