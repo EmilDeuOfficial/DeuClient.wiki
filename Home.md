@@ -2,11 +2,13 @@
 
 DeuClient is a Minecraft launcher for Windows with its own Fabric client mod, **DeuCore**. It is a visual and comfort client: no cheats.
 
-| Part | Technology | Version |
-| --- | --- | --- |
-| Launcher | Electron, React, TypeScript, Vite, Tailwind | 1.0.0 |
-| DeuCore (main) | Fabric, Java 25, Minecraft 26.3 (unobfuscated, Mojang names) | 1.4.0 |
-| DeuCore (small) | Fabric, Java 21 target, Minecraft 1.21.4 (Yarn mappings) | 1.0.0 |
+Current version: **v1.0**
+
+| Part | Technology |
+| --- | --- |
+| Launcher | Electron, React, TypeScript, Vite, Tailwind |
+| DeuCore (main) | Fabric, Java 25, Minecraft 26.3 (unobfuscated, Mojang names) |
+| DeuCore (small) | Fabric, Java 21 target, Minecraft 1.21.4 (Yarn mappings) |
 
 ## For players
 
