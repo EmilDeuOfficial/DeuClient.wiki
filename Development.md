@@ -109,6 +109,5 @@ The Discord demo changes `run\config\discordglass.json`; back it up first if it 
 
 ## Known issues
 
-- `electron/main.ts` calls `initUpdater` twice
 - The uninstaller window is only partly dark
 - Comments are mostly German; the modules still use the older `de.erik` packages and "Glass" names
