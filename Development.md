@@ -55,19 +55,31 @@ The launcher started from the source folder uses the jars in `resources\mods`. A
 Run a development client:
 
 ```powershell
-cd mod\mc26.3; .\gradlew.bat runClient
+cd mod\mc26; .\gradlew.bat runClient "-Ptarget=26.3"
 ```
 
 Typical loop for a mod change:
 
 1. Edit the code
 2. `.\gradlew.bat build` in the mod folder
-3. `npm run embed-mod` in the repository root (needs both mods built)
+3. `npm run embed-mod` in the repository root (needs all targets and the 1.21.4 mod built)
 4. `npm run start`, or build a new installer
 
 **Note:** every launcher copies its own bundled DeuCore into the modpack before each start. A jar copied into a modpack by hand is replaced.
 
 When you add a German text to the mod, add the English text in `eu/deusmp/deucore/Tr.java`. Launcher texts live in `src/i18n.ts`.
+
+## Testing a version
+
+Each target has its own folder under `run\`. To check the finished jar the way a player runs it (not the development client):
+
+```powershell
+cd mod\mc26; .\gradlew.bat prodClient "-Ptarget=1.21.11"
+```
+
+With `-PprodJar=<path>` and `-Poverride_minecraft_version` / `-Poverride_fabric_api_version` the same jar can be checked on another patch version, for example the 26.1 jar on 26.1.1. Use `-Ddeucore.demo.audit=true` (see below) so that every mixin is applied once and a mismatch shows up in the log.
+
+A change in the shared source must work for all targets: build them all before committing.
 
 ## Test modes
 
@@ -95,6 +107,7 @@ JVM properties that open screens one after another and save screenshots to `run\
 | --- | --- |
 | `-Ddeucore.demo=true` | DeuCore demo |
 | `-Ddeucore.demo.exit=true` | Close the game afterwards |
+| `-Ddeucore.demo.audit=true` | Apply all mixins at start and log the result (`[Audit]`) |
 | `-Ddeucore.demo.world=<save>` | Load this save from `run\saves` |
 | `-Ddeucore.demo.wings=<id>`, `-Ddeucore.demo.yaw=<degrees>` | Wings and view angle |
 | `-Ddiscordglass.demo=true` | Discord window with test data |

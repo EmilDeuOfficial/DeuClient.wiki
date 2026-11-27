@@ -1,6 +1,21 @@
-# Mod architecture (Minecraft 26.3)
+# Mod architecture
 
-Folder: `mod/mc26.3`. Minecraft 26.x is unobfuscated, so no mappings are needed.
+Folder: `mod/mc26`. One source tree builds DeuCore for Minecraft 1.21.11 and 26.1 to 26.3.
+
+## Several Minecraft versions
+
+The shared source in `src/` is written for the newest version (26.3). Differences are described per target:
+
+| Path | Purpose |
+| --- | --- |
+| `targets/<target>.properties` | Minecraft and Fabric API version, Java release, platform folders, rename files, skipped mixins. 26.x is unobfuscated; `obfuscated=true` uses Mojang names and remaps the jar |
+| `renames/<name>.txt` | Text replacements `old => new` for older versions, applied in order to a copy of the source |
+| `platform/<name>/java` | Classes that differ; a file here replaces the shared file with the same path |
+| `platform/*/compat/Platform.java` | Keyboard, window icon and options screen (26.3 uses SDL, older versions GLFW) |
+
+To add a version: copy the closest target file, build it, fix compile errors with a rename or a platform file, then run it with `-Ddeucore.demo.audit=true`. Names inside mixin strings are not checked by the compiler.
+
+The launcher gets each jar through `tools/embed-mod.cjs`; `minecraft_versions` lists every version a jar covers. Versions before 26.3 count keys differently, so their default settings come from `resources/default-profile/26-glfw`.
 
 ## Entry points
 

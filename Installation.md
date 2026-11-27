@@ -17,7 +17,7 @@ Java does not need to be installed: the launcher finds a suitable Java or downlo
 ## First start
 
 1. Press **Mit Microsoft anmelden** / **Sign in with Microsoft** and sign in in the window that opens. There is no offline login.
-2. The default modpack **DeuClient** (Fabric, Minecraft 26.3) is already there. Press **Spielen** / **Play**.
+2. The default modpack **DeuClient** (Fabric, Minecraft 26.3) is already there. Press **Spielen** / **Play**. For another version with DeuCore, create a Fabric modpack with Minecraft 1.21.11 or any 26.x version.
 3. On the first start the launcher downloads Minecraft, libraries, assets, Fabric, Fabric API, the performance mods and, if needed, Java.
 4. In game, press **Right Shift** to open the DeuClient mod menu.
 

@@ -1,6 +1,13 @@
 # DeuCore mod
 
-DeuCore is the client side mod. The build for Minecraft 26.3 contains everything below. The 1.21.4 build is much smaller (design, loading screen and main menu).
+DeuCore is the client side mod. Everything below is available on the versions marked "Full".
+
+| Minecraft | DeuCore |
+| --- | --- |
+| 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Full |
+| 1.21.11 | Full |
+| 1.21.4 | Small version: design, loading screen and main menu |
+| Other versions | Not available yet; the launcher still starts them with Fabric |
 
 DeuCore changes what you see and how your own client behaves. It has no cheats.
 

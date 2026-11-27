@@ -3,7 +3,7 @@
 ## Publishing a version
 
 1. Raise `version` in `package.json`. It needs three numbers (`1.0.0`); the release and the app show it as `v1.0`
-2. Build both mods and the launcher (see [Building](Building)); this creates `release\DeuClient-Setup.exe`
+2. Build all mod targets and the launcher (see [Building](Building)); this creates `release\DeuClient-Setup.exe`
 3. Publish:
 
 ```powershell

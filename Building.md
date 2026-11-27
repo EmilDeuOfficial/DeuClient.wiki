@@ -35,13 +35,15 @@ The first build downloads Minecraft, Fabric and Electron and takes noticeably lo
 
 ## Step by step
 
-Mod for Minecraft 26.3:
+DeuCore, one jar per target (a file in `mod\mc26\targets`: `26.3`, `26.2`, `26.1`, `1.21.11`):
 
 ```powershell
-cd mod\mc26.3; .\gradlew.bat build; cd ..\..
+cd mod\mc26; .\gradlew.bat build "-Ptarget=26.2"; cd ..\..
 ```
 
-Mod for Minecraft 1.21.4:
+Without `-Ptarget` the 26.3 jar is built. Jars land in `mod\mc26\build\<target>\libs`.
+
+Small mod for Minecraft 1.21.4:
 
 ```powershell
 cd mod\mc1.21.4; .\gradlew.bat build; cd ..\..
@@ -60,7 +62,7 @@ npm run build
 `npm run build` runs, in this order:
 
 1. `npm run icons`: renders icons, installer images, fonts and cosmetic textures
-2. `npm run embed-mod`: copies the built jars into `resources\mods` and writes `manifest.json` (needs **both** mods built)
+2. `npm run embed-mod`: copies the built jars into `resources\mods` and writes `manifest.json` (needs **all** targets and the 1.21.4 mod built)
 3. `npm run build:main`: compiles the main process to `dist-electron`
 4. `npm run build:renderer`: builds the interface to `dist`
 5. `electron-builder`: creates the installer in `release`
