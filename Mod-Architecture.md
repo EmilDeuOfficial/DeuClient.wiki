@@ -1,6 +1,6 @@
 # Mod architecture
 
-Folder: `mod/mc26`. One source tree builds DeuCore for Minecraft 1.21.11 and 26.1 to 26.3.
+Folder: `mod/mc26`. One source tree builds DeuCore for Minecraft 1.21 to 26.3.
 
 ## Several Minecraft versions
 
@@ -8,10 +8,24 @@ The shared source in `src/` is written for the newest version (26.3). Difference
 
 | Path | Purpose |
 | --- | --- |
-| `targets/<target>.properties` | Minecraft and Fabric API version, Java release, platform folders, rename files, skipped mixins. 26.x is unobfuscated; `obfuscated=true` uses Mojang names and remaps the jar |
-| `renames/<name>.txt` | Text replacements `old => new` for older versions, applied in order to a copy of the source |
-| `platform/<name>/java` | Classes that differ; a file here replaces the shared file with the same path |
+| `targets/<target>.properties` | Minecraft and Fabric API version, Java release, platform folders, rename files, skipped and extra mixins (`skip_mixins`, `extra_mixins`). 26.x is unobfuscated; `obfuscated=true` uses Mojang names and remaps the jar |
+| `renames/<name>.txt` | Text replacements `old => new` for older versions (`regex:` before the left side for a regular expression), applied in order to a copy of the source |
+| `platform/<name>/java` | Classes that differ; a file here replaces the file with the same path from the shared source or an earlier platform folder |
 | `platform/*/compat/Platform.java` | Keyboard, window icon and options screen (26.3 uses SDL, older versions GLFW) |
+
+## Older versions
+
+Each step down builds on the one before: a target lists all rename files and platform folders from newer to older.
+
+| Name | Applies to | Main differences |
+| --- | --- | --- |
+| `mc261`, `mc12111` | 26.1 and older | Screen handling, GUI method names (`render...`) |
+| `mc12110` | 1.21.10 and older | `ResourceLocation`, buttons draw themselves, advancement tab positions |
+| `mc1218` | 1.21.8 and older | Mouse and keyboard classes (`compat/input`, `compat/DeuScreen`), player renderer, skins, F3 and world loading screen |
+| `mc1215` | 1.21.5 and older | 3D matrix stack (`compat/Pose`), render types, older Fabric HUD API, screen background order |
+| `mc1214` | 1.21.4 and older | Textures, effect names, player preview |
+| `mc1213` | 1.21.3 and older | HUD layers through `HudLayerMixin`, texture loading |
+| `mc1211` | 1.21.1 and older | Immediate image drawing (`compat/Blit`), pixel order (`compat/Pixels`), players without render states |
 
 To add a version: copy the closest target file, build it, fix compile errors with a rename or a platform file, then run it with `-Ddeucore.demo.audit=true`. Names inside mixin strings are not checked by the compiler.
 
@@ -75,7 +89,3 @@ The server side is not part of this repository. `CustomCapes` additionally handl
 ## Launcher to game
 
 The launcher passes `-Ddeuclient.data` (data folder), `-Ddeuclient.skin` (skin URL) and `-Ddeuclient.theme` (theme color).
-
-## Minecraft 1.21.4
-
-`mod/mc1.21.4` is a separate, smaller mod with Yarn mappings: design, buttons, loading screen and main menu.

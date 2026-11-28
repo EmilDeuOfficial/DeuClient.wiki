@@ -62,7 +62,7 @@ Typical loop for a mod change:
 
 1. Edit the code
 2. `.\gradlew.bat build` in the mod folder
-3. `npm run embed-mod` in the repository root (needs all targets and the 1.21.4 mod built)
+3. `npm run embed-mod` in the repository root (needs all targets built)
 4. `npm run start`, or build a new installer
 
 **Note:** every launcher copies its own bundled DeuCore into the modpack before each start. A jar copied into a modpack by hand is replaced.

@@ -7,7 +7,7 @@
 | Windows | 10 or 11, x64 | Target system |
 | Git | any | Source |
 | Node.js | 20 or newer (tested with 24) | Launcher |
-| JDK | 25 or newer (tested with 26) | Both mods |
+| JDK | 25 or newer (tested with 26) | DeuCore |
 
 Gradle is downloaded by the wrapper in each mod folder. `JAVA_HOME` must point to the JDK:
 
@@ -35,19 +35,26 @@ The first build downloads Minecraft, Fabric and Electron and takes noticeably lo
 
 ## Step by step
 
-DeuCore, one jar per target (a file in `mod\mc26\targets`: `26.3`, `26.2`, `26.1`, `1.21.11`):
+DeuCore, one jar per target. A target is a file in `mod\mc26\targets`; some jars cover several Minecraft versions:
+
+| Target | Minecraft |
+| --- | --- |
+| `26.3` | 26.3 |
+| `26.2` | 26.2 |
+| `26.1` | 26.1 to 26.1.2 |
+| `1.21.11` | 1.21.11 |
+| `1.21.10` | 1.21.9, 1.21.10 |
+| `1.21.8` | 1.21.6 to 1.21.8 |
+| `1.21.5` | 1.21.5 |
+| `1.21.4` | 1.21.4 |
+| `1.21.3` | 1.21.2, 1.21.3 |
+| `1.21.1` | 1.21, 1.21.1 |
 
 ```powershell
 cd mod\mc26; .\gradlew.bat build "-Ptarget=26.2"; cd ..\..
 ```
 
 Without `-Ptarget` the 26.3 jar is built. Jars land in `mod\mc26\build\<target>\libs`.
-
-Small mod for Minecraft 1.21.4:
-
-```powershell
-cd mod\mc1.21.4; .\gradlew.bat build; cd ..\..
-```
 
 Launcher:
 
@@ -62,7 +69,7 @@ npm run build
 `npm run build` runs, in this order:
 
 1. `npm run icons`: renders icons, installer images, fonts and cosmetic textures
-2. `npm run embed-mod`: copies the built jars into `resources\mods` and writes `manifest.json` (needs **all** targets and the 1.21.4 mod built)
+2. `npm run embed-mod`: copies the built jars into `resources\mods` and writes `manifest.json` (needs **all** targets built)
 3. `npm run build:main`: compiles the main process to `dist-electron`
 4. `npm run build:renderer`: builds the interface to `dist`
 5. `electron-builder`: creates the installer in `release`

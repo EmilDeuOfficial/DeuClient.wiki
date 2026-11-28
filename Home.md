@@ -7,16 +7,14 @@ Current version: **v1.0**
 | Part | Technology |
 | --- | --- |
 | Launcher | Electron, React, TypeScript, Vite, Tailwind |
-| DeuCore | Fabric, one source for Minecraft 1.21.11 and 26.1 to 26.3 |
-| DeuCore (small) | Fabric, Java 21, Minecraft 1.21.4 (Yarn mappings) |
+| DeuCore | Fabric, one source for Minecraft 1.21 to 26.3 (Java 21 up to 1.21.11, Java 25 from 26.1) |
 
 ## Supported Minecraft versions
 
 | Minecraft | DeuCore |
 | --- | --- |
 | 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Full |
-| 1.21.11 | Full |
-| 1.21.4 | Small version: design, loading screen and main menu |
+| 1.21 to 1.21.11 | Full |
 | Other versions | Not available yet; the launcher still starts them with Fabric |
 
 ## For players
