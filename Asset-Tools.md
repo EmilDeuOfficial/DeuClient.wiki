@@ -11,6 +11,7 @@ All scripts are in `tools/` and run with Node from the repository root.
 | `generate-mod-icons.cjs` | Mod menu card icons from `img/*.svg` |
 | `capes.cjs` | Capes (drawn as SVG), previews and Blockbench view files in `tools/capes/` |
 | `shop-assets.cjs` | Copies cosmetics from the mod to `public/cosmetics` for the launcher shop |
+| `pack-icons.cjs` | Modpack icons as Blockbench models and their pictures for the launcher |
 | `embed-mod.cjs` | Copies the built jars to `resources/mods` |
 | `release.cjs` | GitHub release |
 
@@ -38,6 +39,26 @@ A new cape or collection must be added to `Cosmetics` in the mod, to `assets/deu
 | `wings/pairs.cjs` | View files with both wings (`wings/paare/`) |
 
 **Careful:** the generators and `animations.cjs` overwrite manual Blockbench edits. Commit your model before running them and check the diff.
+
+## Modpack icons
+
+The built-in modpack icons are renderings of Blockbench models. The script writes the models to `tools/pack-icons/` and renders them to `src/assets/pack-icons/` (256 x 256, transparent, centered):
+
+```powershell
+node tools\pack-icons.cjs
+```
+
+After editing a model in Blockbench, only render it again:
+
+```powershell
+node tools\pack-icons.cjs --render
+```
+
+**Careful:** without `--render` the script overwrites manual Blockbench edits.
+
+Rendering uses bb-render from the Blockbench MCP server (`blockbench-mcp`, Node 23.6 or newer), which installs it with its first render to `%LOCALAPPDATA%\blockbench-mcp-headless\render`. If it is somewhere else, set `BB_RENDER` to the path of its `cli.mjs`. The pictures are committed, so a normal build does not need the renderer.
+
+A new icon needs a builder function with entries in `ICONS` and `FILL` (and in `ISO` for a block seen from the corner), plus its key in `ICON_KEYS` in `src/components/InstanceIcon.tsx`. The pictures keep their colors; the tile behind them follows the theme color.
 
 ## Installer
 
