@@ -38,6 +38,7 @@ Opens from the game, the main menu or the pause menu.
 | Name icon | DeuClient icon next to names of known DeuClient players |
 | Zoom | Hold **C** (or V, X, Z, B, Alt). Levels 2x, 4x, 6x, 10x, the mouse wheel zooms further, optional smooth transition, mouse sensitivity follows the zoom |
 | Crosshair | Cross, dot, cross with dot, circle, arrow or your own 11x11 shape; preset or custom color |
+| Item Physics | Dropped items lie on the ground instead of floating: flat items lie flat, blocks stand still with a random facing, items tumble in air and water. Spin speed in the air (off, slow, normal, fast) and flat items lie flat can be changed. Visual only, on by default |
 
 ## Modules
 
