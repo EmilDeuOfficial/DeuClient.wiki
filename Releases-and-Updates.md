@@ -16,7 +16,11 @@ For a new mod version also raise `mod_version` in `mod/<project>/gradle.properti
 
 ## Automatic updates
 
-Installed launchers ask the GitHub API for the latest release shortly after the start and every four hours. Drafts and pre-releases are ignored. If the tag is a higher version, the launcher downloads `DeuClient-Setup.exe` in the background and compares it with the SHA-256 checksum GitHub reports for that file. A file that does not match is never run. The update is installed silently when the launcher is closed, or right away with the restart button. Updates only work in the installed version.
+Installed launchers ask the GitHub API for the latest release at every start and then every four hours. Drafts and pre-releases are ignored. If the tag is a higher version, the launcher downloads `DeuClient-Setup.exe` and compares it with the SHA-256 checksum GitHub reports for that file. A file that does not match is never run. Updates only work in the installed version.
+
+At the start this happens in the loading screen: the update is downloaded with a progress bar, installed silently and the launcher starts again. The loading screen goes on without it when the check takes longer than 8 seconds, when the download makes no progress for 30 seconds, or when you press **Download in the background**. The same version is installed automatically only once an hour, so a failing installer cannot keep the launcher from opening.
+
+Updates found later, or left to the background, are installed silently when the launcher is closed, or right away with the restart button.
 
 Keep the file name `DeuClient-Setup.exe` and tags like `v1.1` or `v1.1.2`, otherwise installed launchers do not find the update.
 
