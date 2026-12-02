@@ -27,7 +27,7 @@ Install Iris in the same modpack.
 ## Discord does not connect
 
 - The Discord desktop app must be running
-- Accept the authorization dialog in Discord
+- Press **Sign in** in the Discord window (Ctrl + Y) and accept the dialog in Discord
 - Use **Reset login** in the Discord settings tab
 - With an own app: check ID, secret and the redirect `http://localhost`
 
@@ -37,8 +37,8 @@ Check that the server is running, give friends outside your network the public I
 
 ## Cosmetics are not visible to others
 
-This is expected. See [Shop and cosmetics](Shop-and-Cosmetics#who-can-see-them).
+- Both players need DeuClient v1.2 or newer with **Online sync** switched on
+- Wait about a minute after joining or changing your selection
+- Offline mode servers are not supported
 
-## Reporting a problem
-
-Open an [issue](https://github.com/EmilDeuOfficial/DeuClient/issues) with the version, what you did and the log. Remove tokens and personal data from logs and config files first.
+See [Shop and cosmetics](Shop-and-Cosmetics#who-can-see-them).

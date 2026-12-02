@@ -86,6 +86,10 @@ Six `.bbmodel` files in `assets/deucore/models/wings`, loaded by `WingModel`. On
 
 The server side is not part of this repository. `CustomCapes` additionally handles cape images received from a server.
 
+## Online service
+
+`OnlineCosmetics` shares cosmetics through the service in `server/cosmetics`; its address is in `assets/deucore/online.json` (empty: off, `-Ddeuclient.service` overrides it). The service runs on Node.js or as a Cloudflare Worker, see the [README](https://github.com/EmilDeuOfficial/DeuClient#online-sync-and-privacy).
+
 ## Launcher to game
 
 The launcher passes `-Ddeuclient.data` (data folder), `-Ddeuclient.skin` (skin URL) and `-Ddeuclient.theme` (theme color).

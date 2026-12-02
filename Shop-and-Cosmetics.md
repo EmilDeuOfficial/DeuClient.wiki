@@ -30,4 +30,12 @@ In game you can also:
 
 ## Who can see them
 
-Cosmetics are drawn by your own client. Other DeuClient players only see them if the server forwards them over the `deucore:` plugin channels (see [Mod architecture](Mod-Architecture#network)). A server plugin for this is **not part of this repository**, so on normal servers only you see your cosmetics. The same applies to the DeuClient icon next to other players' names.
+Since v1.2 other DeuClient players see your name icon, wings (with their size, also in place of the elytra) and cape on every server. This works through an online service (`server/cosmetics` in the repository):
+
+- While you are in a world, DeuCore sends your player ID, your selection and your own cape (at most 16 KB, larger ones are scaled down) and asks about the player IDs in the player list.
+- Your Minecraft access token goes to Mojang only; the service asks Mojang to confirm the sign-in.
+- Others see an entry only while it is fresh (8 minutes). It is deleted after 30 days without use.
+- Changes arrive at others within about a minute.
+- Switch **Online sync** off in the mod menu to send nothing.
+
+On offline mode servers others are not shown, because the player IDs differ. Players without DeuClient see none of this.

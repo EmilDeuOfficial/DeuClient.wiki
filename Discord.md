@@ -4,7 +4,9 @@ The Discord module talks to the **Discord desktop app** on the same PC through i
 
 ## Connecting
 
-- By default the module uses the public application ID of Discord's StreamKit overlay. On the first connection Discord asks you to authorize it.
+- Open the Discord window and press **Sign in**. Only then Discord asks you to authorize; nothing pops up on its own at game start.
+- The sign-in is shared by all modpacks of the launcher. Discord sign-ins expire after about a week; the mod then shows a notice and you press **Sign in** again.
+- By default the module uses the public application ID of Discord's StreamKit overlay.
 - Alternatively turn on **Own Discord app** in the settings and enter your application ID and client secret from the [Discord developer portal](https://discord.com/developers/applications). Add `http://localhost` as redirect. Discord restricts the `rpc` scopes of unapproved applications to the owner and invited testers. Rich Presence is available with an own app.
 - **Reset login** removes the stored login.
 

@@ -33,6 +33,7 @@ Maintenance: open the logs folder, clear cache and logs.
 | `cache\`, `logs\` | Cache and logs |
 | `settings.json` | Settings |
 | `accounts.json` | Accounts, tokens encrypted |
+| `discord.json` | Discord sign-in shared by all modpacks (contains login tokens) |
 
 ## Files in a modpack
 
