@@ -30,7 +30,7 @@ In game you can also:
 
 ## Who can see them
 
-Since v1.2 other DeuClient players see your name icon, wings (with their size, also in place of the elytra) and cape on every server. This works through an online service (`server/cosmetics` in the repository):
+Since v1.2.1 other DeuClient players see your name icon, wings (with their size, also in place of the elytra) and cape on every server. This works through an online service (`server/cosmetics` in the repository):
 
 - While you are in a world, DeuCore sends your player ID, your selection and your own cape (at most 16 KB, larger ones are scaled down) and asks about the player IDs in the player list.
 - Your Minecraft access token goes to Mojang only; the service asks Mojang to confirm the sign-in.
