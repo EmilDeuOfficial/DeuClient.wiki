@@ -35,7 +35,7 @@ Since v1.2.1 other DeuClient players see your name icon, wings (with their size,
 - While you are in a world, DeuCore sends your player ID, your selection and your own cape (at most 16 KB, larger ones are scaled down) and asks about the player IDs in the player list.
 - Your Minecraft access token goes to Mojang only; the service asks Mojang to confirm the sign-in.
 - Others see an entry only while it is fresh (8 minutes). It is deleted after 30 days without use.
-- Changes arrive at others within about a minute.
+- Since v1.3.1 changes show up within a few seconds for players who can see you. For players out of sight it can take up to a minute.
 - Switch **Online sync** off in the mod menu to send nothing.
 
 On offline mode servers others are not shown, because the player IDs differ. Players without DeuClient see none of this.

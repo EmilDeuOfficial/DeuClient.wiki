@@ -27,6 +27,7 @@ Opens from the game, the main menu or the pause menu.
 - Tabs: Mod menu, Capes, Wings, HUD, Theme color, Options
 - Categories, favorites and search
 - Every feature is a card with an on/off switch and a settings page
+- Scrollbars can be dragged; a click beside the handle jumps there
 
 ## Client features
 
@@ -51,6 +52,8 @@ Opens from the game, the main menu or the pause menu.
 The inventory, chests, furnaces, the creative inventory, all other containers and the hotbar use the dark DeuClient design with round corners. Borders, the selected hotbar slot and progress arrows follow your theme color.
 
 Dark mode is on by default. Switch it off or on with the **Dark mode** card in the mod menu; the game reloads its textures for a moment.
+
+The gear on the card chooses the **hotbar** style: **Tiles** (single tiles, default), **Bar** (one solid bar with dividers), **Minimal** (a faint bar without slots) or **Mod menu** (slots like the cards of the mod menu, the chosen one filled with your theme color). The new style appears when you leave the settings.
 
 It recolors the graphics of the Minecraft version you are playing, so it needs no resource pack. Server menus with their own container graphics stay as the server made them.
 
@@ -114,7 +117,7 @@ If Inventory Profiles Next is installed, this feature stays off.
 
 ## Look
 
-The recipe book, the experience bar and the level number use the client design and follow the theme color.
+The recipe book, the experience bar and the level number use the client design and follow the theme color. The button that opens the recipe book shows the book of Minecraft, tinted in your theme color.
 
 ## Modules
 

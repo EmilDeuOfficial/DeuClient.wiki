@@ -38,7 +38,7 @@ Check that the server is running, give friends outside your network the public I
 ## Cosmetics are not visible to others
 
 - Both players need DeuClient v1.2.1 or newer with **Online sync** switched on (in v1.2 the sign-in did not work)
-- Wait about a minute after joining or changing your selection
+- Wait a few seconds after joining or changing your selection (up to a minute for the icon of players out of sight)
 - Offline mode servers are not supported
 - The game log (`logs/latest.log` in the modpack folder) says what happens: look for lines starting with `Online-Cosmetics:`
 - Running the service yourself: it has to be as new as the mod. Copy `server/cosmetics` to the server again and restart it
