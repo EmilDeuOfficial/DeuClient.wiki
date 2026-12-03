@@ -4,7 +4,7 @@ The launcher has a frameless window with its own title bar and a sidebar.
 
 | Page | What it does |
 | --- | --- |
-| Home | Play button with modpack selection, play time and counts, recently played modpacks |
+| Home | Your player in 3D, a big play button with modpack picker, play time and counts, and cards that lead to DeuCore, HUD and modules, and mods and packs |
 | Modpacks | Create, import, edit and delete modpacks. See [Modpacks and mods](Modpacks-and-Mods) |
 | Servers | Run your own server on this PC. See [Server hosting](Server-Hosting) |
 | Shop | Capes and wings. See [Shop and cosmetics](Shop-and-Cosmetics) |

@@ -10,6 +10,7 @@ All scripts are in `tools/` and run with Node from the repository root.
 | `generate-ingame-ui.cjs` | UI fonts, line icons and shop assets |
 | `generate-mod-icons.cjs` | Mod menu card icons from `img/*.svg` |
 | `generate-recipe-book.cjs` | Recipe book textures in the client design |
+| `generate-advancement-window.cjs` | Advancement window and its tooltip boxes in the client design |
 | `generate-xp-bar.cjs` | Experience bar textures |
 | `capes.cjs` | Capes (drawn as SVG), previews and Blockbench view files in `tools/capes/` |
 | `shop-assets.cjs` | Copies cosmetics from the mod to `public/cosmetics` for the launcher shop |
