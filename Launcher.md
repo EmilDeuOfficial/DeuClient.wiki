@@ -4,7 +4,7 @@ The launcher has a frameless window with its own title bar and a sidebar.
 
 | Page | What it does |
 | --- | --- |
-| Home | Your player in 3D, a big play button with modpack picker, play time and counts, and cards that lead to DeuCore, HUD and modules, and mods and packs |
+| Home | Your player in 3D, a big play button with modpack picker, play time and counts, and cards for DeuCore (opens the shop), HUD and modules (information only, they live in the game) and mods and packs (opens the selected modpack) |
 | Modpacks | Create, import, edit and delete modpacks. See [Modpacks and mods](Modpacks-and-Mods) |
 | Servers | Run your own server on this PC. See [Server hosting](Server-Hosting) |
 | Shop | Capes and wings. See [Shop and cosmetics](Shop-and-Cosmetics) |
@@ -35,11 +35,17 @@ A console window shows the game log (can be turned off). It closes when Minecraf
 | Group | Mods (from Modrinth) |
 | --- | --- |
 | More FPS | Sodium, Lithium, FerriteCore, ImmediatelyFast, EntityCulling, More Culling, BadOptimizations, ModernFix, Packet Fixer, C2ME |
-| Better visuals | Iris, Continuity, 3D Skin Layers, Not Enough Animations, Model Gap Fix, Chat Heads |
-| Comfort | Mod Menu, Xaero's Minimap, Xaero's World Map, Zoomify, AppleSkin, Jade, Mouse Tweaks, Shulker Box Tooltip, REI, Controlling, Reese's Sodium Options, Sodium Extra, Simple Voice Chat, Full Brightness Toggle |
+| Better visuals | Iris, Continuity, Not Enough Animations, Model Gap Fix |
+| Comfort | Mod Menu, Jade, REI, Controlling, Reese's Sodium Options, Simple Voice Chat |
 
 A mod is only offered if there is a build for the Minecraft version of the target modpack.
+
+Zoom, minimap, world map, food values, shulker preview, chat heads, 3D skins, mouse tweaks and full brightness are built into [DeuCore](DeuCore-Mod), so they are not listed here.
 
 ## Theme color
 
 Settings offers preset colors and a custom color. It recolors the launcher and, from the next game start, DeuCore (as long as "Wie Launcher" / "Same as launcher" is selected in game).
+
+## Screenshots
+
+The **Screenshots** tab of a modpack shows its pictures. Click one to open it; the bin below it moves it to the Windows recycle bin.

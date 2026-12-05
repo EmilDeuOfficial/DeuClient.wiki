@@ -40,8 +40,8 @@ Opens from the game, the main menu or the pause menu.
 | Online sync | DeuClient players see each other's name icon, wings and capes on every server. Off: nothing is sent, your entry is deleted. See [Shop and cosmetics](Shop-and-Cosmetics#who-can-see-them) |
 | Fullbright | Everything is bright, toggled with **G** (or another key). No night vision effect or icon |
 | NoFog | Removes distance and weather fog; under water and in lava only if switched on. Many servers forbid seeing in lava |
-| Low Fire | The fire in front of your eyes sits lower while you burn (three levels) |
-| Low Shield | The shield in your hand sits lower, also while blocking (three levels) |
+| Low Fire | The fire in front of your eyes sits lower while you burn (three levels); can also hide it completely |
+| Low Shield | The shield in your hand sits lower, also while blocking (three levels); can also hide it completely |
 | Tab ping | The ping of every player as a number in the player list. Your own ping is measured every 10 seconds, the others come from the server |
 | Zoom | Hold **C** (or V, X, Z, B, Alt). Levels 2x, 4x, 6x, 10x, the mouse wheel zooms further, optional smooth transition, mouse sensitivity follows the zoom |
 | Crosshair | Cross, dot, cross with dot, circle, arrow or your own 11x11 shape; preset or custom color |
@@ -114,6 +114,73 @@ In the mod menu, tab **Sort** of Inventory Tweaks:
 Some server menus look like a chest, so the buttons appear there too. Switch **Show sort buttons** off if you do not want that.
 
 If Inventory Profiles Next is installed, this feature stays off.
+
+## Minimap
+
+A map of your surroundings in a corner of the screen. Block colors come from the block textures, grass, leaves and water take the color of the biome. The map turns with your view (switch **Lock north up** to keep north on top) and fills from where you stand outwards.
+
+Coordinates, biome and clock sit on a card below the map in the style of the HUD elements (switch **Text below the map**).
+
+Entities are colored dots: players white, animals yellow, monsters orange, items red, everything else purple. While you hold **Tab** they show their heads (setting **Heads**: with Tab, always, never).
+
+Editing a waypoint from the world map keeps the map in the background. Waypoints can have one of eight colors or your own, mixed with the hue, saturation and brightness bars or typed as a color code.
+
+| Key | Action |
+| --- | --- |
+| **M** | World map |
+| **B** | New waypoint |
+| **U** | Waypoint list |
+| **I** / **O** | Zoom in / out |
+| **Z** (hold) | Enlarge the minimap |
+
+| Setting tab | Options |
+| --- | --- |
+| Map | Size, shape (square or round), corner or free position (**Change position**), zoom, lock north up, compass letters, cave view, chunk grid, slime chunks, biome borders, relief, flowers, cave brightness, fine size |
+| Look | Opacity, frame, arrow size and color |
+| Trail | On or off, duration, color, width |
+| Info | Text below the map on or off, coordinates, biome, clock, real time, facing, block light |
+| Radar | Players, monsters, animals, items, everything else, heads, dot size, height range, radar on servers |
+| Waypoints | On the minimap, far ones at the edge, badge size, show in the world, range and distance in the world, point on death |
+
+The radar is off on servers until you allow it; check the server rules first. Sneaking and invisible players are never shown. Slime chunks need the world seed and are only available in singleplayer. If Xaero's Minimap is installed, this feature stays off.
+
+## World map
+
+Press **M**. Drag to move, use the wheel to zoom in fine steps, **Space** jumps back to you. Loaded mobs and players show as dots, with **Tab** as heads (setting **Show entities**). Right click opens a menu: waypoint here, teleport, copy coordinates; on a waypoint also edit, share in chat, hide and delete. Teleporting needs cheats or the permission on the server. **Share in chat** posts the waypoint; players with DeuClient can click it to put it on their own map. The settings cover opening zoom, wheel zoom, coordinate bar, chunk highlight, background, waypoints, arrow, radar and trail.
+
+The buttons at the bottom open the settings, zoom, the searchable waypoint panel, cave view, other dimensions, trail, chunk grid, biome borders and slime chunks. The trail is a line along the way you just walked and fades after a while (twelve seconds by default). The chunk under the mouse is highlighted. The cave view covers all loaded chunks, shows floors with relief, lava, water and walls, and only the entities near its height. Biome borders appear for land you have explored since this feature exists. Maps are stored per world or server in `config/deucore-map`. If Xaero's World Map is installed, this feature stays off.
+
+## Food HUD
+
+Looks and behaves like [AppleSkin](https://modrinth.com/mod/appleskin) by squeek502 (public domain):
+
+- Saturation as a golden outline on the hunger bar, exhaustion as a pattern behind it
+- While you hold food, the hunger, saturation and health it would restore flash on the bars
+- Food and saturation values as icons in the item tooltip, optionally only with Shift
+
+On servers the client only learns saturation when hunger or health change, and it does not learn exhaustion at all, so these two are exact in singleplayer only.
+
+## World textures
+
+| Feature | Description |
+| --- | --- |
+| Better grass | Grass blocks, paths, podzol, mycelium, nylium and snowy grass look on their sides like on top |
+| Server resource packs | Unchanged copies of game files in a server pack are ignored; what the server changed is shown without dark mode, theme color, ore outlines or better grass on top; server buttons replace the DeuClient buttons, and a server-designed game menu is shown without the DeuClient wordmark |
+| Large server packs | Font loading of big server resource packs is much faster, so the server no longer drops the connection while loading |
+| Server list | Start button and arrows for sorting in the DeuClient style |
+| Ore outlines | Every ore gets a border in its color and brighter nuggets; copper in orange and turquoise |
+
+Both are on by default and built from the textures of the game or your resource pack when they load; switching reloads the textures. They do not glow in the dark.
+
+## More comfort
+
+| Feature | Description |
+| --- | --- |
+| Shulker preview | The content of a shulker box as a grid instead of the text list; the ender chest shows what it held when you last opened it |
+| Chat heads | The sender's head in front of chat messages |
+| 3D skins | The second skin layer (hat, jacket, sleeves, trousers) gets depth, for players nearby |
+
+Always on, without a switch: where a HUD element or the minimap lies behind the chat, the chat background gets much more transparent, the chat keeps 16384 messages instead of 100, server addresses are pinged without a slow name lookup, and leaving a singleplayer world returns to the menu at once while the world is saved in the background. Each of these stays off if the matching original mod is installed.
 
 ## Look
 
