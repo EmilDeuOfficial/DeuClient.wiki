@@ -123,7 +123,7 @@ Coordinates, biome and clock sit on a card below the map in the style of the HUD
 
 Entities are colored dots: players white, animals yellow, monsters orange, items red, everything else purple. While you hold **Tab** they show their heads (setting **Heads**: with Tab, always, never).
 
-Editing a waypoint from the world map keeps the map in the background. Waypoints can have one of eight colors or your own, mixed with the hue, saturation and brightness bars or typed as a color code.
+Editing a waypoint from the world map keeps the map in the background. Waypoints can have one of eight colors or your own, one of 19 icons in a clean line style (or the first letter) and a shape (rounded, circle, diamond or no background at all), mixed with the hue, saturation and brightness bars or typed as a color code.
 
 | Key | Action |
 | --- | --- |
@@ -165,10 +165,12 @@ On servers the client only learns saturation when hunger or health change, and i
 | Feature | Description |
 | --- | --- |
 | Better grass | Grass blocks, paths, podzol, mycelium, nylium and snowy grass look on their sides like on top |
+| Sky | Own sky color (one color or a rainbow), sunrise and sunset color or off, star brightness and stars in the daytime, cloud color. Night, rain and thunder darken the colors as usual. Clouds cannot be colored in 1.21.11. Skies from resource packs in the OptiFine format (`assets/minecraft/optifine/sky/world0`, `world-1`, `world1` with `sky1.properties` and so on: source, blend, fade times, rotation, axis, weather) are drawn behind the sun and moon, switch with "Sky from resource packs". Works in Minecraft 26.1 to 26.3, not yet in 1.21.11 and older |
+| Durability | Tooltip line of tools, weapons and armor: `Durability: 209 / 250` (the left number green, gold or red), as a bar `[███▒▒▒▒▒▒▒]` or as a word. Settings: style, colors, label, show at full durability, only with Shift |
 | Server resource packs | Unchanged copies of game files in a server pack are ignored; what the server changed is shown without dark mode, theme color, ore outlines or better grass on top; server buttons replace the DeuClient buttons, and a server-designed game menu is shown without the DeuClient wordmark |
 | Large server packs | Font loading of big server resource packs is much faster, so the server no longer drops the connection while loading |
 | Server list | Start button and arrows for sorting in the DeuClient style |
-| Ore outlines | Every ore gets a border in its color and brighter nuggets; copper in orange and turquoise |
+| Ore outlines | Every ore gets a one pixel border with a gradient in the color of its ore (dark corners, bright middle of the edges), copper in orange and turquoise. The look follows the pack New Glowing Ores by GridExpert (CC BY-NC-SA 4.0), drawn by code from the game's own textures. The pack's glow and connected borders are not part of it |
 
 Both are on by default and built from the textures of the game or your resource pack when they load; switching reloads the textures. They do not glow in the dark.
 
