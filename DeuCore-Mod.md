@@ -12,7 +12,7 @@ DeuCore changes what you see and how your own client behaves. It has no cheats.
 
 ## Interface
 
-- Own main menu with server sidebar and profile
+- Own main menu with server sidebar and profile; buttons added by other mods (for example replay or mod list buttons) are shown there in the same style
 - Loading screens with the DeuClient logo
 - Flat, rounded buttons, sliders, checkboxes, text fields, tabs and tooltips
 - Redesigned pause menu, world and server list, advancement window and friends panels
@@ -43,7 +43,7 @@ Opens from the game, the main menu or the pause menu.
 | Low Fire | The fire in front of your eyes sits lower while you burn (three levels); can also hide it completely |
 | Low Shield | The shield in your hand sits lower, also while blocking (three levels); can also hide it completely |
 | Tab ping | The ping of every player as a number in the player list. Your own ping is measured every 10 seconds, the others come from the server |
-| Zoom | Hold **C** (or V, X, Z, B, Alt). Levels 2x, 4x, 6x, 10x, the mouse wheel zooms further, optional smooth transition, mouse sensitivity follows the zoom |
+| Zoom | Hold **C** (or V, X, Z, B, Alt). Levels 2x, 4x, 6x, 10x, the mouse wheel zooms further (up to 100x), optional smooth transition, mouse sensitivity follows the zoom |
 | Crosshair | Cross, dot, cross with dot, circle, arrow or your own 11x11 shape; preset or custom color |
 | Item Physics | Dropped items lie on the ground instead of floating: flat items lie flat, blocks stand still with a random facing, items tumble in air and water. Spin speed in the air (off, slow, normal, fast) and flat items lie flat can be changed. Visual only, on by default |
 
@@ -135,7 +135,7 @@ Editing a waypoint from the world map keeps the map in the background. Waypoints
 
 | Setting tab | Options |
 | --- | --- |
-| Map | Size, shape (square or round), corner or free position (**Change position**), zoom, lock north up, compass letters, cave view, chunk grid, slime chunks, biome borders, relief, flowers, cave brightness, fine size |
+| Map | Size, shape (square or round), corner or free position (**Change position**, or drag it in the HUD editor; the mouse wheel changes its size there), zoom, lock north up, compass letters, cave view, chunk grid, slime chunks, biome borders, relief, flowers, cave brightness, fine size |
 | Look | Opacity, frame, arrow size and color |
 | Trail | On or off, duration, color, width |
 | Info | Text below the map on or off, coordinates, biome, clock, real time, facing, block light |
@@ -146,7 +146,7 @@ The radar is off on servers until you allow it; check the server rules first. Sn
 
 ## World map
 
-Press **M**. Drag to move, use the wheel to zoom in fine steps, **Space** jumps back to you. Loaded mobs and players show as dots, with **Tab** as heads (setting **Show entities**). Right click opens a menu: waypoint here, teleport, copy coordinates; on a waypoint also edit, share in chat, hide and delete. Teleporting needs cheats or the permission on the server. **Share in chat** posts the waypoint; players with DeuClient can click it to put it on their own map. The settings cover opening zoom, wheel zoom, coordinate bar, chunk highlight, background, waypoints, arrow, radar and trail.
+Press **M**. Drag to move, use the wheel to zoom in fine steps (from 0.03x to 48x), **Space** jumps back to you. Loaded mobs and players show as dots, with **Tab** as heads (setting **Show entities**). Right click opens a menu: waypoint here, teleport, copy coordinates; on a waypoint also edit, share in chat, hide and delete. Teleporting needs cheats or the permission on the server. **Share in chat** posts the waypoint; players with DeuClient can click it to put it on their own map. The settings cover opening zoom, wheel zoom, coordinate bar, chunk highlight, background, waypoints, arrow, radar and trail.
 
 The buttons at the bottom open the settings, zoom, the searchable waypoint panel, cave view, other dimensions, trail, chunk grid, biome borders and slime chunks. The trail is a line along the way you just walked and fades after a while (twelve seconds by default). The chunk under the mouse is highlighted. The cave view covers all loaded chunks, shows floors with relief, lava, water and walls, and only the entities near its height. Biome borders appear for land you have explored since this feature exists. Maps are stored per world or server in `config/deucore-map`. If Xaero's World Map is installed, this feature stays off.
 
@@ -166,6 +166,7 @@ On servers the client only learns saturation when hunger or health change, and i
 | --- | --- |
 | Better grass | Grass blocks, paths, podzol, mycelium, nylium and snowy grass look on their sides like on top |
 | Sky | Own sky color (one color or a rainbow), sunrise and sunset color or off, star brightness and stars in the daytime, cloud color. Night, rain and thunder darken the colors as usual. Clouds cannot be colored in 1.21.11. Skies from resource packs in the OptiFine format (`assets/minecraft/optifine/sky/world0`, `world-1`, `world1` with `sky1.properties` and so on: source, blend, fade times, rotation, axis, weather) are drawn behind the sun and moon, switch with "Sky from resource packs". Works in Minecraft 26.1 to 26.4, not yet in 1.21.11 and older |
+| Spotify | [SpotifyControl](https://github.com/EmilDeuOfficial/SpotifyControl) built in: player, playlists, search, lyrics in the world and listening parties, **Ctrl + M**. Takes the client color (switch **Client color**). Log in with your own Spotify app (see the SpotifyControl page); without Premium only local mode works |
 | Color filter | Brightness, contrast, saturation and hue of the whole picture, with presets (black and white, vivid, pale, high contrast, dark, bright). You choose whether it works in the game, in menus or both. Minecraft 26.1 to 26.4 |
 | Durability | Tooltip line of tools, weapons and armor: `Durability: 209 / 250` (the left number green, gold or red), as a bar `[███▒▒▒▒▒▒▒]` or as a word. Settings: style, colors, label, show at full durability, only with Shift |
 | Server resource packs | Unchanged copies of game files in a server pack are ignored; what the server changed is shown without dark mode, theme color, ore outlines or better grass on top; server buttons replace the DeuClient buttons, and a server-designed game menu is shown without the DeuClient wordmark |
