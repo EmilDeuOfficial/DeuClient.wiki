@@ -13,6 +13,10 @@ The shared source in `src/` is written for the newest version (26.3). Difference
 | `platform/<name>/java` | Classes that differ; a file here replaces the file with the same path from the shared source or an earlier platform folder |
 | `platform/*/compat/Platform.java` | Keyboard, window icon and options screen (26.3 uses SDL, older versions GLFW) |
 
+## Newer version
+
+Minecraft 26.4 changed screens, buttons, textures, HUD elements and inventory slots. Its target adds the rename file and platform folder `mc264` on top of the shared source: maps and capes use `compat/DynTexture`, the shulker preview and mouse tweaks work with the new slot widgets.
+
 ## Older versions
 
 Each step down builds on the one before: a target lists all rename files and platform folders from newer to older.

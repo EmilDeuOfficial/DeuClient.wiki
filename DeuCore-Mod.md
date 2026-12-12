@@ -4,7 +4,7 @@ DeuCore is the client side mod. Everything below is available on the versions ma
 
 | Minecraft | DeuCore |
 | --- | --- |
-| 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | Full |
+| 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 | Full |
 | 1.21 to 1.21.11 | Full |
 | Other versions | Not available yet; the launcher still starts them with Fabric |
 
@@ -165,8 +165,8 @@ On servers the client only learns saturation when hunger or health change, and i
 | Feature | Description |
 | --- | --- |
 | Better grass | Grass blocks, paths, podzol, mycelium, nylium and snowy grass look on their sides like on top |
-| Sky | Own sky color (one color or a rainbow), sunrise and sunset color or off, star brightness and stars in the daytime, cloud color. Night, rain and thunder darken the colors as usual. Clouds cannot be colored in 1.21.11. Skies from resource packs in the OptiFine format (`assets/minecraft/optifine/sky/world0`, `world-1`, `world1` with `sky1.properties` and so on: source, blend, fade times, rotation, axis, weather) are drawn behind the sun and moon, switch with "Sky from resource packs". Works in Minecraft 26.1 to 26.3, not yet in 1.21.11 and older |
-| Color filter | Brightness, contrast, saturation and hue of the whole picture, with presets (black and white, vivid, pale, high contrast, dark, bright). You choose whether it works in the game, in menus or both. Minecraft 26.1 to 26.3 |
+| Sky | Own sky color (one color or a rainbow), sunrise and sunset color or off, star brightness and stars in the daytime, cloud color. Night, rain and thunder darken the colors as usual. Clouds cannot be colored in 1.21.11. Skies from resource packs in the OptiFine format (`assets/minecraft/optifine/sky/world0`, `world-1`, `world1` with `sky1.properties` and so on: source, blend, fade times, rotation, axis, weather) are drawn behind the sun and moon, switch with "Sky from resource packs". Works in Minecraft 26.1 to 26.4, not yet in 1.21.11 and older |
+| Color filter | Brightness, contrast, saturation and hue of the whole picture, with presets (black and white, vivid, pale, high contrast, dark, bright). You choose whether it works in the game, in menus or both. Minecraft 26.1 to 26.4 |
 | Durability | Tooltip line of tools, weapons and armor: `Durability: 209 / 250` (the left number green, gold or red), as a bar `[███▒▒▒▒▒▒▒]` or as a word. Settings: style, colors, label, show at full durability, only with Shift |
 | Server resource packs | Unchanged copies of game files in a server pack are ignored; what the server changed is shown without dark mode, theme color, ore outlines or better grass on top; server buttons replace the DeuClient buttons, and a server-designed game menu is shown without the DeuClient wordmark |
 | Large server packs | Font loading of big server resource packs is much faster, so the server no longer drops the connection while loading |

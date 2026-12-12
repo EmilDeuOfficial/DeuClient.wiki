@@ -20,7 +20,7 @@ Java does not need to be installed: the launcher finds a suitable Java or downlo
 On the very first start a short setup asks what matters most to you (maximum FPS, balanced or best visuals). From that and your PC it sets memory, Java arguments, process priority and the DeuCore features. You can skip it or run it again in the settings.
 
 1. Press **Mit Microsoft anmelden** / **Sign in with Microsoft** and sign in in the window that opens. There is no offline login.
-2. The default modpack **DeuClient** (Fabric, Minecraft 26.3) is already there. Press **Spielen** / **Play**. For another version with DeuCore, create a Fabric modpack with any Minecraft version from 1.21 to 26.3.
+2. The default modpack **DeuClient** (Fabric, Minecraft 26.4) is already there. Press **Spielen** / **Play**. For another version with DeuCore, create a Fabric modpack with any Minecraft version from 1.21 to 26.3.
 3. On the first start the launcher downloads Minecraft, libraries, assets, Fabric, Fabric API, the performance mods and, if needed, Java.
 4. In game, press **Right Shift** to open the DeuClient mod menu.
 

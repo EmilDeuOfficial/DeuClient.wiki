@@ -39,6 +39,7 @@ DeuCore, one jar per target. A target is a file in `mod\mc26\targets`; some jars
 
 | Target | Minecraft |
 | --- | --- |
+| `26.4` | 26.4 |
 | `26.3` | 26.3 |
 | `26.2` | 26.2 |
 | `26.1` | 26.1 to 26.1.2 |
