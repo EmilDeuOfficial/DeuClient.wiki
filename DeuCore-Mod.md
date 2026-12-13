@@ -43,7 +43,7 @@ Opens from the game, the main menu or the pause menu.
 | Low Fire | The fire in front of your eyes sits lower while you burn (three levels); can also hide it completely |
 | Low Shield | The shield in your hand sits lower, also while blocking (three levels); can also hide it completely |
 | Tab ping | The ping of every player as a number in the player list. Your own ping is measured every 10 seconds, the others come from the server |
-| Zoom | Hold **C** (or V, X, Z, B, Alt). Levels 2x, 4x, 6x, 10x, the mouse wheel zooms further (up to 100x), optional smooth transition, mouse sensitivity follows the zoom |
+| Zoom | Hold **C** (or V, X, Z, B, Alt). Levels 2x, 4x, 6x, 10x, the mouse wheel zooms further (up to 300x), optional smooth transition, mouse sensitivity follows the zoom |
 | Crosshair | Cross, dot, cross with dot, circle, arrow or your own 11x11 shape; preset or custom color |
 | Item Physics | Dropped items lie on the ground instead of floating: flat items lie flat, blocks stand still with a random facing, items tumble in air and water. Spin speed in the air (off, slow, normal, fast) and flat items lie flat can be changed. Visual only, on by default |
 
@@ -133,6 +133,8 @@ Editing a waypoint from the world map keeps the map in the background. Waypoints
 | **I** / **O** | Zoom in / out |
 | **Z** (hold) | Enlarge the minimap |
 
+With [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) installed, its mute key moves once from **M** (the world map) to **K**.
+
 Keys of the client only work exactly as set: with another key held as well (for example **Ctrl + M** instead of **M**) they do nothing. Walking and jumping keys do not count, and while holding the zoom key you may also sneak and sprint.
 
 | Setting tab | Options |
@@ -148,7 +150,7 @@ The radar is off on servers until you allow it; check the server rules first. Sn
 
 ## World map
 
-Press **M**. Drag to move, use the wheel to zoom in fine steps (from 0.03x to 48x), **Space** jumps back to you. Loaded mobs and players show as dots, with **Tab** as heads (setting **Show entities**). Right click opens a menu: waypoint here, teleport, copy coordinates; on a waypoint also edit, share in chat, hide and delete. Teleporting needs cheats or the permission on the server. **Share in chat** posts the waypoint; players with DeuClient can click it to put it on their own map. The settings cover opening zoom, wheel zoom, coordinate bar, chunk highlight, background, waypoints, arrow, radar and trail.
+Press **M**. Drag to move, use the wheel to zoom in fine steps (from 0.015x to 128x), **Space** jumps back to you. Loaded mobs and players show as dots, with **Tab** as heads (setting **Show entities**). Right click opens a menu: waypoint here, teleport, copy coordinates; on a waypoint also edit, share in chat, hide and delete. Teleporting needs cheats or the permission on the server. **Share in chat** posts the waypoint; players with DeuClient can click it to put it on their own map. The settings cover opening zoom, wheel zoom, coordinate bar, chunk highlight, background, waypoints, arrow, radar and trail.
 
 The buttons at the bottom open the settings, zoom, the searchable waypoint panel, cave view, other dimensions, trail, chunk grid, biome borders and slime chunks. The trail is a line along the way you just walked and fades after a while (twelve seconds by default). The chunk under the mouse is highlighted. The cave view covers all loaded chunks, shows floors with relief, lava, water and walls, and only the entities near its height. Biome borders appear for land you have explored since this feature exists. Maps are stored per world or server in `config/deucore-map`. If Xaero's World Map is installed, this feature stays off.
 
@@ -168,6 +170,8 @@ On servers the client only learns saturation when hunger or health change, and i
 | --- | --- |
 | Better grass | Grass blocks, paths, podzol, mycelium, nylium and snowy grass look on their sides like on top |
 | Sky | Own sky color (one color or a rainbow), sunrise and sunset color or off, star brightness and stars in the daytime, cloud color. Night, rain and thunder darken the colors as usual. Clouds cannot be colored in 1.21.11. Skies from resource packs in the OptiFine format (`assets/minecraft/optifine/sky/world0`, `world-1`, `world1` with `sky1.properties` and so on: source, blend, fade times, rotation, axis, weather) are drawn behind the sun and moon, switch with "Sky from resource packs". Works in Minecraft 26.1 to 26.4, not yet in 1.21.11 and older |
+| DeuClient font | Menus, chat and overlays use the DeuClient font; signs and server packs with their own default font keep the Minecraft font |
+| Graphics | From Minecraft 26.2 the DeuClient sets **Prefer Vulkan** when the setting is on Default; OpenGL stays if you choose it |
 | Spotify | [SpotifyControl](https://github.com/EmilDeuOfficial/SpotifyControl) built in: player, playlists, search, lyrics in the world and listening parties, **Ctrl + M**. Takes the client color (switch **Client color**) and can be switched off completely. Log in with your own Spotify app (see the SpotifyControl page); without Premium only local mode works |
 | Color filter | Brightness, contrast, saturation and hue of the whole picture, with presets (black and white, vivid, pale, high contrast, dark, bright). You choose whether it works in the game, in menus or both. Minecraft 26.1 to 26.4 |
 | Durability | Tooltip line of tools, weapons and armor: `Durability: 209 / 250` (the left number green, gold or red), as a bar `[███▒▒▒▒▒▒▒]` or as a word. Settings: style, colors, label, show at full durability, only with Shift |
