@@ -15,7 +15,7 @@ The Discord module talks to the **Discord desktop app** on the same PC through i
 | Action | Key |
 | --- | --- |
 | Open Discord window | Ctrl + Y |
-| Mute | Ctrl + M |
+| Mute | Ctrl + Shift + M |
 | Deafen (also mutes) | Ctrl + D |
 | Show or hide call overlay | Ctrl + H |
 | Leave call | not set |

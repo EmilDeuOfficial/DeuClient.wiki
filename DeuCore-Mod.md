@@ -133,6 +133,8 @@ Editing a waypoint from the world map keeps the map in the background. Waypoints
 | **I** / **O** | Zoom in / out |
 | **Z** (hold) | Enlarge the minimap |
 
+Keys of the client only work exactly as set: with another key held as well (for example **Ctrl + M** instead of **M**) they do nothing. Walking and jumping keys do not count, and while holding the zoom key you may also sneak and sprint.
+
 | Setting tab | Options |
 | --- | --- |
 | Map | Size, shape (square or round), corner or free position (**Change position**, or drag it in the HUD editor; the mouse wheel changes its size there), zoom, lock north up, compass letters, cave view, chunk grid, slime chunks, biome borders, relief, flowers, cave brightness, fine size |
@@ -166,7 +168,7 @@ On servers the client only learns saturation when hunger or health change, and i
 | --- | --- |
 | Better grass | Grass blocks, paths, podzol, mycelium, nylium and snowy grass look on their sides like on top |
 | Sky | Own sky color (one color or a rainbow), sunrise and sunset color or off, star brightness and stars in the daytime, cloud color. Night, rain and thunder darken the colors as usual. Clouds cannot be colored in 1.21.11. Skies from resource packs in the OptiFine format (`assets/minecraft/optifine/sky/world0`, `world-1`, `world1` with `sky1.properties` and so on: source, blend, fade times, rotation, axis, weather) are drawn behind the sun and moon, switch with "Sky from resource packs". Works in Minecraft 26.1 to 26.4, not yet in 1.21.11 and older |
-| Spotify | [SpotifyControl](https://github.com/EmilDeuOfficial/SpotifyControl) built in: player, playlists, search, lyrics in the world and listening parties, **Ctrl + M**. Takes the client color (switch **Client color**). Log in with your own Spotify app (see the SpotifyControl page); without Premium only local mode works |
+| Spotify | [SpotifyControl](https://github.com/EmilDeuOfficial/SpotifyControl) built in: player, playlists, search, lyrics in the world and listening parties, **Ctrl + M**. Takes the client color (switch **Client color**) and can be switched off completely. Log in with your own Spotify app (see the SpotifyControl page); without Premium only local mode works |
 | Color filter | Brightness, contrast, saturation and hue of the whole picture, with presets (black and white, vivid, pale, high contrast, dark, bright). You choose whether it works in the game, in menus or both. Minecraft 26.1 to 26.4 |
 | Durability | Tooltip line of tools, weapons and armor: `Durability: 209 / 250` (the left number green, gold or red), as a bar `[███▒▒▒▒▒▒▒]` or as a word. Settings: style, colors, label, show at full durability, only with Shift |
 | Server resource packs | Unchanged copies of game files in a server pack are ignored; what the server changed is shown without dark mode, theme color, ore outlines or better grass on top; server buttons replace the DeuClient buttons, and a server-designed game menu is shown without the DeuClient wordmark |
