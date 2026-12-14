@@ -19,11 +19,28 @@ Changing the Minecraft version of a modpack moves the old `mods` folder to a `mo
 
 ## Tabs of a modpack
 
-Overview, mods, resource packs, shaders, worlds, screenshots and settings (name, icon, memory, version).
+Overview, mods, resource packs, shaders, datapacks, worlds, screenshots and settings (name, icon, memory, version).
 
 ## Content from Modrinth
 
-Search with filters, view details, install including required dependencies, enable, disable, delete, check for updates and update all. Shaders need Iris.
+Search with filters, view details, install including required dependencies, enable, disable, delete, check for updates and update all. Shaders need Iris; the hint about it disappears once Iris is installed and enabled.
+
+## Adding your own files
+
+Drag `.jar` and `.zip` files from the Explorer into an open modpack, or onto its card in the list. The launcher sorts them by their content:
+
+| File | Goes to |
+|---|---|
+| `.jar` with `fabric.mod.json` | `mods` |
+| `.zip` with `pack.mcmeta` and `assets/` | `resourcepacks` |
+| `.zip` with `pack.mcmeta` and `data/` | `datapacks` |
+| `.zip` with `shaders/` | `shaderpacks` |
+
+Other files are refused with a message. An older version of the same mod is disabled, not deleted.
+
+## Datapacks
+
+Datapacks of a modpack live in its `datapacks` folder and are searched and installed like mods. With DeuCore the game loads that folder in every world, newly created ones too, and enables new packs by itself; you can still switch a pack off per world. Without DeuCore (vanilla or a version DeuCore does not support) the launcher copies them into the existing worlds before each start and removes its copies again when you remove the pack. A world you create during that session gets them at the next start.
 
 ## Preinstalled mods
 
