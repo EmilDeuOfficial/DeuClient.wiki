@@ -65,4 +65,4 @@ A new icon needs a builder function with entries in `ICONS` and `FILL` (and in `
 
 ## Installer
 
-The dark theme is in `installer/installer.nsh`; the images come from `img/installer-*.svg` through `generate-icons.cjs`.
+The installer is built by Tauri from a custom NSIS template: `src-tauri/nsis/installer.nsi` is the template, `src-tauri/nsis/theme.nsh` holds the dark theme, the green checkboxes and the clean-up of an old Electron installation. The images come from `img/installer-*.svg` through `generate-icons.cjs`. To see its pages without installing, compile a small mock NSIS script that includes `theme.nsh` with the cached `makensis.exe` (`%LOCALAPPDATA%\tauri\NSIS-3.13`).

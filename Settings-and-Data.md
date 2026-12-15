@@ -32,7 +32,7 @@ Maintenance: open the logs folder, clear cache and logs.
 | `capes\` | Own capes |
 | `cache\`, `logs\` | Cache and logs |
 | `settings.json` | Settings |
-| `accounts.json` | Accounts, tokens encrypted |
+| `accounts-rust.json` | Accounts, tokens encrypted with Windows DPAPI (launchers before v1.5 used `accounts.json`, which is only read and never changed) |
 | `discord.json` | Discord sign-in shared by all modpacks (contains login tokens) |
 
 ## Files in a modpack

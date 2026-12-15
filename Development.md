@@ -29,7 +29,6 @@ The repository contains no `.gitignore`. Before your first commit, add these lin
 ```text
 node_modules/
 dist/
-dist-electron/
 release/
 build/
 target/
@@ -44,9 +43,10 @@ run/
 
 | Command | Use |
 | --- | --- |
-| `npm run dev` | Vite dev server (port 5173) with hot reload for the interface; restart it after changes in `electron/` |
-| `npm run start` | Build the launcher and start it |
-| `npm run typecheck` | Type check |
+| `npm run dev` | Tauri window with the Vite dev server (port 5173): the interface reloads on save, Rust changes recompile and restart the window |
+| `npm run dev:web` | Only the Vite dev server; the interface runs in a browser without the Rust backend |
+| `npm run typecheck` | Type check of the interface |
+| `cargo check` in `src-tauri` | Type check of the Rust backend |
 
 The launcher started from the source folder uses the jars in `resources\mods`. After a mod change run `npm run embed-mod`.
 
@@ -63,7 +63,7 @@ Typical loop for a mod change:
 1. Edit the code
 2. `.\gradlew.bat build` in the mod folder
 3. `npm run embed-mod` in the repository root (needs all targets built)
-4. `npm run start`, or build a new installer
+4. `npm run dev`, or build a new installer
 
 **Note:** every launcher copies its own bundled DeuCore into the modpack before each start. A jar copied into a modpack by hand is replaced.
 
@@ -92,12 +92,10 @@ For development only.
 | `DEUCLIENT_DATA_DIR` | Use another data folder (keeps your real data safe) |
 | `DEUCLIENT_BUNDLED_MODS` | Use another folder with bundled mods |
 | `DEUCLIENT_DRY_RUN=1` | Prepare a game start without starting Java |
-| `DEUCLIENT_SCREENSHOT=<file.png>` | Save a screenshot of the interface and exit |
-| `DEUCLIENT_SCREENSHOT_DELAY`, `DEUCLIENT_SCREENSHOT_WAIT` | Waiting times in milliseconds |
-| `DEUCLIENT_SCREENSHOT_JS`, `DEUCLIENT_SCREENSHOT_PROBE` | JavaScript to run before the screenshot, or to print a value |
-| `DEUCLIENT_WINDOW=<width>x<height>` | Window size for layout tests |
 | `DEUCLIENT_TEST_JVM`, `DEUCLIENT_TEST_GAME` | Extra arguments for the game |
 | `DEUCLIENT_AZURE_CLIENT_ID` | Own Azure client ID |
+
+For interface screenshots start the debug build (`cargo build` in `src-tauri`, with `npm run dev:web` running) with `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS=--remote-debugging-port=9333` and capture the window over the Chrome DevTools protocol.
 
 ### Mod demo mode
 

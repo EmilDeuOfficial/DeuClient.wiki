@@ -13,7 +13,7 @@ The launcher has a frameless window with its own title bar and a sidebar.
 
 ## Accounts
 
-Sign-in goes Microsoft, then Xbox Live, XSTS and Minecraft services. Several accounts can be saved and switched. Tokens are encrypted with Electron `safeStorage` (Windows DPAPI) and are never passed to the interface.
+Sign-in goes Microsoft, then Xbox Live, XSTS and Minecraft services. Several accounts can be saved and switched. Tokens are encrypted with Windows DPAPI and are never passed to the interface.
 
 ## Starting the game
 

@@ -2,15 +2,15 @@
 
 ## Publishing a version
 
-1. Raise `version` in `package.json`. It needs three numbers (`1.0.0`); the release and the app show it as `v1.0`
-2. Build all mod targets and the launcher (see [Building](Building)); this creates `release\DeuClient-Setup.exe`
+1. Raise the version in `package.json`, `src-tauri/tauri.conf.json` and `src-tauri/Cargo.toml`. It needs three numbers (`1.5.0`); the release and the app show it as `v1.5`
+2. Build all mod targets and the launcher (see [Building](Building)); this creates `release\DeuClient-Setup.exe`. `npm run build` rewrites some tracked files; check `git status` before committing
 3. Publish:
 
 ```powershell
-npm run release
+npm run release -- notes.md
 ```
 
-The script creates the GitHub release (for example `v1.0`) with the installer as its only file. The release name is the version without anything in front. The script needs the GitHub CLI (`gh`) signed in with write access, and refuses if the release already exists or the installer in `release\` was built for another version.
+The script creates the GitHub release (for example `v1.5`, with the text from `notes.md`) with the installer as its only file. The release name is the version without anything in front. The script needs the GitHub CLI (`gh`) signed in with write access, and refuses if the release already exists or the installer for this version is missing.
 
 For a new mod version also raise `mod_version` in `mod/<project>/gradle.properties`.
 
@@ -24,4 +24,4 @@ Updates found later, or left to the background, are installed silently when the 
 
 Keep the file name `DeuClient-Setup.exe` and tags like `v1.1` or `v1.1.2`, otherwise installed launchers do not find the update.
 
-The code is in `electron/updater.ts`.
+The code is in `src-tauri/src/updater.rs`. Launchers before v1.5 (Electron) update through the same release file: the new installer tries to remove the old installation, and everybody signs in once again.

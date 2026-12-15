@@ -8,6 +8,8 @@
 | Git | any | Source |
 | Node.js | 20 or newer (tested with 24) | Launcher |
 | JDK | 25 or newer (tested with 26) | DeuCore |
+| Rust | stable, MSVC target | Launcher backend (`src-tauri`) |
+| Visual Studio Build Tools | C++ workload | Linker for Rust; WebView2 ships with Windows 10 and 11 |
 
 Gradle is downloaded by the wrapper in each mod folder. `JAVA_HOME` must point to the JDK:
 
@@ -31,7 +33,7 @@ powershell -ExecutionPolicy Bypass -File .\tools\build.ps1
 
 This builds every `mod\mc*` project, runs `npm install` if needed and `npm run build`. Result: `release\DeuClient-Setup.exe`.
 
-The first build downloads Minecraft, Fabric and Electron and takes noticeably longer.
+The first build downloads Minecraft and Fabric and compiles all Rust dependencies, so it takes noticeably longer.
 
 ## Step by step
 
@@ -71,15 +73,14 @@ npm run build
 
 1. `npm run icons`: renders icons, installer images, fonts and cosmetic textures
 2. `npm run embed-mod`: copies the built jars into `resources\mods` and writes `manifest.json` (needs **all** targets built)
-3. `npm run build:main`: compiles the main process to `dist-electron`
-4. `npm run build:renderer`: builds the interface to `dist`
-5. `electron-builder`: creates the installer in `release`
+3. `tauri build`: builds the interface to `dist` (`npm run build:renderer`), compiles the Rust backend and creates the NSIS installer in `src-tauri\target\release\bundle\nsis`
+4. `node tools/collect-installer.cjs`: copies the installer to `release\DeuClient-Setup.exe`
 
-`build\`, `dist\`, `dist-electron\` and `release\` are generated.
+`build\`, `dist\`, `src-tauri\target\` and `release\` are generated.
 
 ## Changed files after a build
 
-A build rewrites some tracked files: font definitions, the cape view files in `tools\capes`, the jars in `resources\mods`, `package-lock.json` and line endings. If you did not work on assets, these changes carry no new content. Only commit the files you meant to change, and check `git diff` before discarding anything.
+A build rewrites some tracked files: font definitions in `mod\mc26`, the cape view files in `tools\capes`, the jars in `resources\mods`, `package-lock.json` and line endings. If you did not work on assets, these changes carry no new content. Only commit the files you meant to change, and check `git diff` before discarding anything.
 
 ## Own Azure client ID
 
@@ -89,5 +90,5 @@ Without an own client ID the launcher uses the public Microsoft Live client, lik
 2. Account type "Personal Microsoft accounts only"
 3. Redirect URI, platform "Public client/native": `https://login.microsoftonline.com/common/oauth2/nativeclient`
 4. Under Authentication turn on "Allow public client flows"
-5. Set the client ID in `electron/auth/config.ts` or start with the environment variable `DEUCLIENT_AZURE_CLIENT_ID`
+5. Start the launcher with the environment variable `DEUCLIENT_AZURE_CLIENT_ID` set to your client ID (see `oauth_config` in `src-tauri/src/msauth.rs`)
 6. New apps must be approved by Mojang for the Minecraft API: [request access](https://aka.ms/mce-reviewappid)

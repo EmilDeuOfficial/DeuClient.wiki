@@ -4,6 +4,10 @@
 
 The installed launcher copies its **own bundled** `DeuCore.jar` into the modpack before every start. Copying a jar into the modpack by hand is undone. Build and run a new installer, or start the launcher from the source folder with `npm run start`. See [Development](Development).
 
+## The launcher asks me to sign in again after the update
+
+Since v1.5 the launcher runs on Tauri with a Rust backend and stores accounts in a new encrypted file (`accounts-rust.json`). Tokens saved by older versions cannot be read, so sign in with Microsoft once. Modpacks, worlds and settings are kept.
+
 ## Windows warns about the installer
 
 The installer is not code signed. Only run installers from this repository's releases or ones you built yourself.
