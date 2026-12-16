@@ -1,5 +1,9 @@
 # Troubleshooting
 
+## Report a bug
+
+The launcher has a **Report a bug** button in the sidebar, and the DeuCore menu (Right Shift) has a **Report a bug** tab. The launcher sends title, description, launcher version, the Minecraft version of the selected modpack, the Windows version and your player name (optionally the last lines of the game output). The menu tab opens the report form in your browser with the mod and Minecraft version filled in. If the report service cannot be reached, the launcher offers to open a GitHub issue instead. Each sender can send five reports per hour.
+
 ## A change to the mod does not show up in game
 
 The installed launcher copies its **own bundled** `DeuCore.jar` into the modpack before every start. Copying a jar into the modpack by hand is undone. Build and run a new installer, or start the launcher from the source folder with `npm run start`. See [Development](Development).

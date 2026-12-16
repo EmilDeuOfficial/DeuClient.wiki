@@ -30,6 +30,8 @@ In game you can also:
 
 ## Who can see them
 
+The same service collects bug reports from the launcher and the game. The owner reads them at `<service address>/admin` with the admin token (own server: file `data/admin` in the data folder or the environment variable `ADMIN_TOKEN`; Cloudflare: `deploy-cosmetics.ps1` sets it and shows it once). After an update of the service files, copy them to the server again and run the install script once more.
+
 Since v1.2.1 other DeuClient players see your name icon, wings (with their size, also in place of the elytra) and cape on every server. This works through an online service (`server/cosmetics` in the repository):
 
 - While you are in a world, DeuCore sends your player ID, your selection and your own cape (at most 16 KB, larger ones are scaled down) and asks about the player IDs in the player list.
