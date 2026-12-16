@@ -17,6 +17,8 @@ Sign-in goes Microsoft, then Xbox Live, XSTS and Minecraft services. Several acc
 
 ## Starting the game
 
+While Minecraft runs, the **Play** button on the home page and in the modpack header turns into a red **Stop** button. It asks first, because stopping ends the game without saving the world.
+
 The launcher uses its own start implementation:
 
 1. Check and refresh the account token
