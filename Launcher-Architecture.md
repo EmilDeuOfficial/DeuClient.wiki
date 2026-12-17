@@ -49,7 +49,7 @@ To add a feature:
 | `App.tsx` | Layout and pages |
 | `store.tsx` | State |
 | `bridge.ts`, `api.ts` | `window.deu` on top of Tauri and the typed calls |
-| `i18n.ts`, `autotranslate.ts` | German and English texts |
+| `i18n.ts`, `locales/`, `autotranslate.ts` | Interface texts: German and English in `i18n.ts`, one file per further language in `locales/` (Spanish, French, Italian, Portuguese, Russian, Chinese, Japanese, Hindi); `autotranslate.ts` translates texts built into pages, other languages show them in English |
 | `theme.ts` | Rotates all green tones to the theme color |
 | `tint.ts`, `components/Emblem.tsx` | Recolor the DeuClient logo in the theme color |
 | `press.ts` | Quiet press animation for every button |

@@ -67,7 +67,7 @@ Typical loop for a mod change:
 
 **Note:** every launcher copies its own bundled DeuCore into the modpack before each start. A jar copied into a modpack by hand is replaced.
 
-When you add a German text to the mod, add the English text in `eu/deusmp/deucore/Tr.java`. Launcher texts live in `src/i18n.ts`.
+When you add a German text to the mod, add the English text in `eu/deusmp/deucore/Tr.java`. Launcher texts live in `src/i18n.ts` (German, English) and `src/locales/<code>.ts` (one file per further language). Every language file must contain every key; the type check (`npm run typecheck`) fails otherwise. Texts built into a page in German need an English entry in `src/autotranslate.ts`.
 
 ## Testing a version
 
