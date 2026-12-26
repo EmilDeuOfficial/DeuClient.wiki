@@ -26,8 +26,7 @@ DeuCore changes what you see and how your own client behaves. It has no cheats.
 Opens from the game, the main menu or the pause menu.
 
 - A floating window with a side bar: Mods, Capes, Wings, Color, HUD, Options and Report; search and favorites at the top, categories at the bottom
-- Categories, favorites and search
-- Every feature is a card with an on/off switch and a settings page
+- Click a tile to switch a feature on or off; the gear opens its settings
 - Scrollbars can be dragged; a click beside the handle jumps there
 
 ## Client features

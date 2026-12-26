@@ -1,10 +1,10 @@
 # Launcher
 
-The launcher has a frameless window with its own title bar and a sidebar.
+The launcher has a frameless window with its own title bar, a narrow side bar and the account menu at the top right. Behind it all is a cabin built in Minecraft: sharp on the home page, soft at the edges, and it follows the mouse.
 
 | Page | What it does |
 | --- | --- |
-| Home | Your player in 3D, a big play button with modpack picker, play time and counts, and cards for DeuCore (opens the shop), HUD and modules (information only, they live in the game) and mods and packs (opens the selected modpack) |
+| Home | Your player in 3D in front of the cabin, modpack picker and play button at the bottom left; on the right your latest modpacks, your servers and the developer's links |
 | Modpacks | Create, import, edit and delete modpacks. See [Modpacks and mods](Modpacks-and-Mods) |
 | Servers | Run your own server on this PC. See [Server hosting](Server-Hosting) |
 | Shop | Capes and wings. See [Shop and cosmetics](Shop-and-Cosmetics) |
