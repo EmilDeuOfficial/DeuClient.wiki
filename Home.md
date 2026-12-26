@@ -2,7 +2,7 @@
 
 DeuClient is a Minecraft launcher for Windows with its own Fabric client mod, **DeuCore**. It is a visual and comfort client: no cheats.
 
-Current version: **v1.5.6**
+Current version: **v1.6**
 
 | Part | Technology |
 | --- | --- |

@@ -12,7 +12,8 @@ DeuCore changes what you see and how your own client behaves. It has no cheats.
 
 ## Interface
 
-- Own main menu with server sidebar and profile; buttons added by other mods (for example replay or mod list buttons) are shown there in the same style
+- Own main menu with the server bar on the left, profile and quick buttons at the top and a cosmetics card; buttons added by other mods (for example replay or mod list buttons) are shown there in the same style
+- Menus are drawn finer than with Minecraft's "Auto" GUI scale (1080p: factor 2, 1440p: factor 3); HUD, inventory and chat keep your setting
 - Loading screens with the DeuClient logo
 - Flat, rounded buttons, sliders, checkboxes, text fields, tabs and tooltips
 - Redesigned pause menu, world and server list, advancement window and friends panels
@@ -24,7 +25,7 @@ DeuCore changes what you see and how your own client behaves. It has no cheats.
 
 Opens from the game, the main menu or the pause menu.
 
-- Tabs: Mod menu, Capes, Wings, HUD, Theme color, Options
+- A floating window with a side bar: Mods, Capes, Wings, Color, HUD, Options and Report; search and favorites at the top, categories at the bottom
 - Categories, favorites and search
 - Every feature is a card with an on/off switch and a settings page
 - Scrollbars can be dragged; a click beside the handle jumps there
